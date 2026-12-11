@@ -1,0 +1,145 @@
+{
+ "base": "https://blakedyer.github.io/curriculum_atlas/",
+ "photos": [
+  {
+   "source": "build/html/assets/heroes/cave-program.jpg",
+   "route": "assets/heroes/cave-program.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/51/519bb4f635fbc3a926a84c0f69636b8e81161f7dd317ac7a40cf30d51869b1b8.jpg",
+   "sha256": "519bb4f635fbc3a926a84c0f69636b8e81161f7dd317ac7a40cf30d51869b1b8",
+   "bytes": 712205,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5c/5cb006d95ad4e6a6a203280c02091dae2fb3446e3da3c0ee11e3ac89c941edbd.jpg",
+   "web_sha256": "5cb006d95ad4e6a6a203280c02091dae2fb3446e3da3c0ee11e3ac89c941edbd",
+   "web_bytes": 263830
+  },
+  {
+   "source": "build/html/assets/heroes/course-overview.jpg",
+   "route": "assets/heroes/course-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/58/58f6eac03d983410e2cfcd89f676724293095242ecfc51fab4b4bd2190a98657.jpg",
+   "sha256": "58f6eac03d983410e2cfcd89f676724293095242ecfc51fab4b4bd2190a98657",
+   "bytes": 1132832,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/44/447a1a60f4083da34f580d09c3058fed57c1e9541356ba701afb3908c04cd677.jpg",
+   "web_sha256": "447a1a60f4083da34f580d09c3058fed57c1e9541356ba701afb3908c04cd677",
+   "web_bytes": 397674
+  },
+  {
+   "source": "build/html/assets/heroes/program-overview.jpg",
+   "route": "assets/heroes/program-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1d/1d3ba1c71509331e4bda3dd9a0c6061f378ecf50f310f41716d7bed1e0cf7fc6.jpg",
+   "sha256": "1d3ba1c71509331e4bda3dd9a0c6061f378ecf50f310f41716d7bed1e0cf7fc6",
+   "bytes": 609717,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8b/8b6f69215c9cc5cb24f053f668e86fe6bcd2cd7528e09ac102ecb4bd9faaed20.jpg",
+   "web_sha256": "8b6f69215c9cc5cb24f053f668e86fe6bcd2cd7528e09ac102ecb4bd9faaed20",
+   "web_bytes": 172415
+  },
+  {
+   "source": "build/html/assets/heroes/rockies-program.jpg",
+   "route": "assets/heroes/rockies-program.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/43/43b5c7e58be589f2201c4a109912b51f4f028f5c6c5d54262636482815914918.jpg",
+   "sha256": "43b5c7e58be589f2201c4a109912b51f4f028f5c6c5d54262636482815914918",
+   "bytes": 1479717,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9a/9a8d16cabf927245d62b451e8b975fc5fd33e1adf1f68a3549cf1b28ef28d268.jpg",
+   "web_sha256": "9a8d16cabf927245d62b451e8b975fc5fd33e1adf1f68a3549cf1b28ef28d268",
+   "web_bytes": 581357
+  },
+  {
+   "source": "build/html/assets/heroes/turtle-course.jpg",
+   "route": "assets/heroes/turtle-course.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a4/a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56.jpg",
+   "sha256": "a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56",
+   "bytes": 393209,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a4/a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56.jpg",
+   "web_sha256": "a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56",
+   "web_bytes": 393209
+  },
+  {
+   "source": "build/html/assets/heroes/waves-course.jpg",
+   "route": "assets/heroes/waves-course.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/61/61d7561a220c692a720b883ca7dcb149511a6c863cc3800768a2f72711c22fd0.jpg",
+   "sha256": "61d7561a220c692a720b883ca7dcb149511a6c863cc3800768a2f72711c22fd0",
+   "bytes": 635599,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/24/24daa3ea306b8176603526a51e9393ff3dc33d357b8723804e40fd06c129c37c.jpg",
+   "web_sha256": "24daa3ea306b8176603526a51e9393ff3dc33d357b8723804e40fd06c129c37c",
+   "web_bytes": 223519
+  },
+  {
+   "source": "build/html/assets/heroes/workflow-overview.jpg",
+   "route": "assets/heroes/workflow-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/14/14a9f39f0d3d3ee1858e2f7bc2462dec4093d24468695e914fa76d5141766433.jpg",
+   "sha256": "14a9f39f0d3d3ee1858e2f7bc2462dec4093d24468695e914fa76d5141766433",
+   "bytes": 873812,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/08/08d3cbd7fb4d9e212c3e54a44b6f0893774850e1334a60afe1e8afcc8723f1bb.jpg",
+   "web_sha256": "08d3cbd7fb4d9e212c3e54a44b6f0893774850e1334a60afe1e8afcc8723f1bb",
+   "web_bytes": 296343
+  },
+  {
+   "source": "site_assets/heroes/cave-program.jpg",
+   "route": "assets/heroes/cave-program.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/51/519bb4f635fbc3a926a84c0f69636b8e81161f7dd317ac7a40cf30d51869b1b8.jpg",
+   "sha256": "519bb4f635fbc3a926a84c0f69636b8e81161f7dd317ac7a40cf30d51869b1b8",
+   "bytes": 712205,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5c/5cb006d95ad4e6a6a203280c02091dae2fb3446e3da3c0ee11e3ac89c941edbd.jpg",
+   "web_sha256": "5cb006d95ad4e6a6a203280c02091dae2fb3446e3da3c0ee11e3ac89c941edbd",
+   "web_bytes": 263830
+  },
+  {
+   "source": "site_assets/heroes/course-overview.jpg",
+   "route": "assets/heroes/course-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/58/58f6eac03d983410e2cfcd89f676724293095242ecfc51fab4b4bd2190a98657.jpg",
+   "sha256": "58f6eac03d983410e2cfcd89f676724293095242ecfc51fab4b4bd2190a98657",
+   "bytes": 1132832,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/44/447a1a60f4083da34f580d09c3058fed57c1e9541356ba701afb3908c04cd677.jpg",
+   "web_sha256": "447a1a60f4083da34f580d09c3058fed57c1e9541356ba701afb3908c04cd677",
+   "web_bytes": 397674
+  },
+  {
+   "source": "site_assets/heroes/program-overview.jpg",
+   "route": "assets/heroes/program-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1d/1d3ba1c71509331e4bda3dd9a0c6061f378ecf50f310f41716d7bed1e0cf7fc6.jpg",
+   "sha256": "1d3ba1c71509331e4bda3dd9a0c6061f378ecf50f310f41716d7bed1e0cf7fc6",
+   "bytes": 609717,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8b/8b6f69215c9cc5cb24f053f668e86fe6bcd2cd7528e09ac102ecb4bd9faaed20.jpg",
+   "web_sha256": "8b6f69215c9cc5cb24f053f668e86fe6bcd2cd7528e09ac102ecb4bd9faaed20",
+   "web_bytes": 172415
+  },
+  {
+   "source": "site_assets/heroes/rockies-program.jpg",
+   "route": "assets/heroes/rockies-program.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/43/43b5c7e58be589f2201c4a109912b51f4f028f5c6c5d54262636482815914918.jpg",
+   "sha256": "43b5c7e58be589f2201c4a109912b51f4f028f5c6c5d54262636482815914918",
+   "bytes": 1479717,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9a/9a8d16cabf927245d62b451e8b975fc5fd33e1adf1f68a3549cf1b28ef28d268.jpg",
+   "web_sha256": "9a8d16cabf927245d62b451e8b975fc5fd33e1adf1f68a3549cf1b28ef28d268",
+   "web_bytes": 581357
+  },
+  {
+   "source": "site_assets/heroes/turtle-course.jpg",
+   "route": "assets/heroes/turtle-course.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a4/a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56.jpg",
+   "sha256": "a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56",
+   "bytes": 393209,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a4/a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56.jpg",
+   "web_sha256": "a47ff207669ea67d6e7dba631b82e97ad8d3257158d5709b58980d2a9d6b7f56",
+   "web_bytes": 393209
+  },
+  {
+   "source": "site_assets/heroes/waves-course.jpg",
+   "route": "assets/heroes/waves-course.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/61/61d7561a220c692a720b883ca7dcb149511a6c863cc3800768a2f72711c22fd0.jpg",
+   "sha256": "61d7561a220c692a720b883ca7dcb149511a6c863cc3800768a2f72711c22fd0",
+   "bytes": 635599,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/24/24daa3ea306b8176603526a51e9393ff3dc33d357b8723804e40fd06c129c37c.jpg",
+   "web_sha256": "24daa3ea306b8176603526a51e9393ff3dc33d357b8723804e40fd06c129c37c",
+   "web_bytes": 223519
+  },
+  {
+   "source": "site_assets/heroes/workflow-overview.jpg",
+   "route": "assets/heroes/workflow-overview.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/14/14a9f39f0d3d3ee1858e2f7bc2462dec4093d24468695e914fa76d5141766433.jpg",
+   "sha256": "14a9f39f0d3d3ee1858e2f7bc2462dec4093d24468695e914fa76d5141766433",
+   "bytes": 873812,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/08/08d3cbd7fb4d9e212c3e54a44b6f0893774850e1334a60afe1e8afcc8723f1bb.jpg",
+   "web_sha256": "08d3cbd7fb4d9e212c3e54a44b6f0893774850e1334a60afe1e8afcc8723f1bb",
+   "web_bytes": 296343
+  }
+ ]
+}

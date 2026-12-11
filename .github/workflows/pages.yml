@@ -28,6 +28,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Restore verified photo build inputs
+        run: python3 tools/photo_assets.py hydrate
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -53,6 +56,9 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Route public photographs to Backblaze
+        run: python3 tools/photo_assets.py publish build/html
 
       - name: Upload site files
         uses: actions/upload-pages-artifact@v3
